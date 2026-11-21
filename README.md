@@ -45,6 +45,4 @@ origin (`/api/...`), so there is no API URL or CORS setting.
 Athletes join a coach with the invite code in the mobile app (`/my-coach/join` in the main app API,
 which reads the same `Coach` / `CoachAthlete` tables).
 
-## API (`/api`)
-
 
