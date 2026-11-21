@@ -1,13 +1,26 @@
 {
   "name": "coach-platform",
+  "version": "1.0.0",
   "private": true,
+  "description": "Xtreme Forge coach platform: dashboard and API in one Next.js project",
   "scripts": {
-    "install:all": "npm install --prefix server && npm install --prefix web",
-    "dev:server": "npm run dev --prefix server",
-    "dev:web": "npm run dev --prefix web",
-    "dev": "concurrently -n server,web -c cyan,magenta \"npm:dev:server\" \"npm:dev:web\""
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "setup-db": "node scripts/setup-db.js",
+    "create-coach": "node scripts/create-coach.js"
   },
-  "devDependencies": {
-    "concurrently": "^9.1.0"
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1175.0",
+    "@aws-sdk/s3-request-presigner": "^3.1175.0",
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.4.2",
+    "firebase-admin": "^14.5.1",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.11.3",
+    "next": "^15.1.0",
+    "nodemailer": "^9.1.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
   }
 }
