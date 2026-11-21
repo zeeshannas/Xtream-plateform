@@ -47,7 +47,4 @@ which reads the same `Coach` / `CoachAthlete` tables).
 
 ## API (`/api`)
 
-`POST /auth/login`, then with `Authorization: Bearer <token>`:
-`GET|PUT /coach/profile`, `PUT /coach/profile/photo`, `GET|POST /coach/athletes`,
-`GET|DELETE /coach/athletes/:id`, `GET /coach/athletes/:id/activity`, `POST /coach/notify`.
-A coach can only see their own athletes.
+
