@@ -1,5 +1,5 @@
 import bcrypt from "bcryptjs";
-import { one, pool, query } from "@/lib/db";
+import { getPool, one, query } from "@/lib/db";
 import { HttpError, json, readJson, route } from "@/lib/http";
 import { EMAIL_RE, parseProfile } from "@/lib/coach";
 import { sendAthleteWelcome } from "@/lib/mail";
@@ -59,7 +59,7 @@ export const POST = route(async ({ req, coach }) => {
   }
   const passwordHash = await bcrypt.hash(password, 12);
 
-  const conn = await pool.getConnection();
+  const conn = await getPool().getConnection();
   let athleteId;
   try {
     await conn.beginTransaction();
