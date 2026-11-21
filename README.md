@@ -30,7 +30,7 @@ Coaches are normally created by the super admin in the admin panel. From the com
 
 ## .env
 
-`DATABASE_URL`, `COACH_JWT_SECRET`, `PORT`, `SMTP_*` (welcome emails), `AWS_*` (profile photos),
+`DATABASE_URL`, `COACH_JWT_SECRET`, `PORT`, `SMTP_*` (welcome emails), `S3_BUCKET`, `S3_REGION`, `S3_ACCESS_KEY_ID`, `S3_SECRET_ACCESS_KEY` (profile photos; not `AWS_*`, Vercel reserves those),
 `FIREBASE_SERVICE_ACCOUNT_JSON` (push notifications). The dashboard calls the API on the same
 origin (`/api/...`), so there is no API URL or CORS setting.
 
