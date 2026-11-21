@@ -42,7 +42,6 @@ origin (`/api/...`), so there is no API URL or CORS setting.
 - **Message:** one message as a push notification to the selected athletes (or one athlete from their page).
 - **Settings:** profile and photo. The invite code is in the top bar (copy only).
 
-Athletes join a coach with the invite code in the mobile app (`/my-coach/join` in the main app API,
-which reads the same `Coach` / `CoachAthlete` tables).
+
 
 
