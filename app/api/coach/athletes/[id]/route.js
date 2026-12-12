@@ -1,7 +1,7 @@
 import { one, query } from "@/lib/db";
 import { json, route } from "@/lib/http";
 import { linkOf } from "@/lib/coach";
-import { signUrl } from "@/lib/s3";
+import { signUrl } from "@/lib/gcs";
 
 export const GET = route(async ({ params, coach }) => {
   const athleteId = Number(params.id);

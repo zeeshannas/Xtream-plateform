@@ -3,7 +3,7 @@ import { getPool, one, query } from "@/lib/db";
 import { HttpError, json, readJson, route } from "@/lib/http";
 import { EMAIL_RE, parseProfile } from "@/lib/coach";
 import { sendAthleteWelcome } from "@/lib/mail";
-import { signUrl } from "@/lib/s3";
+import { signUrl } from "@/lib/gcs";
 
 export const GET = route(async ({ req, coach }) => {
   const q = new URL(req.url).searchParams.get("search");

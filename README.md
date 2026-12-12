@@ -8,7 +8,7 @@ own secret (`COACH_JWT_SECRET`).
 ```
 app/            pages (login, home, athletes, message, settings) and API routes (app/api)
 components/     dashboard UI pieces
-lib/            server code (db, auth, mail, push, S3) and the browser api client
+lib/            server code (db, auth, mail, push, GCS) and the browser api client
 scripts/        setup-db, create-coach
 public/         logo and login photo
 schema.sql      the Coach and CoachAthlete tables
@@ -30,7 +30,7 @@ Coaches are normally created by the super admin in the admin panel. From the com
 
 ## .env
 
-`DATABASE_URL`, `COACH_JWT_SECRET`, `PORT`, `SMTP_*` (welcome emails), `S3_BUCKET`, `S3_REGION`, `S3_ACCESS_KEY_ID`, `S3_SECRET_ACCESS_KEY` (profile photos; not `AWS_*`, Vercel reserves those),
+`DATABASE_URL`, `COACH_JWT_SECRET`, `PORT`, `SMTP_*` (welcome emails), `GCS_BUCKET`, `GCS_CREDENTIALS_JSON` (media: profile photos, images, videos),
 `FIREBASE_SERVICE_ACCOUNT_JSON` (push notifications). The dashboard calls the API on the same
 origin (`/api/...`), so there is no API URL or CORS setting.
 
